@@ -1,68 +1,22 @@
+# Michael Smith (@webdarens)
 
-<br clear="both">
+Full-Stack, Python & Web3 Engineer building async backends, crypto payment gateways, DeFi execution tooling, and enterprise automation.
 
-<div align="center">
-  <img src=assets/SAO_K.gif width="400" height="auto">
-</div>
+## Selected Work
 
-###
+| Repository | Stack | Focus |
+| :--- | :--- | :--- |
+| [sol-evm-swap-monitor](https://github.com/webdarens/sol-evm-swap-monitor) | Python, Asyncio, Web3 | Multi-RPC failover pool, CPMM quote estimator, pre-trade slippage and circuit-breaker guard |
+| [crypto-checkout-gateway](https://github.com/webdarens/crypto-checkout-gateway) | FastAPI, SQLite, TypeScript | Replay-safe HMAC-SHA512 webhook verification and idempotent crypto/fiat invoice ledger |
+| [tg-commerce-miniapp-kit](https://github.com/webdarens/tg-commerce-miniapp-kit) | Python, Telegram WebApp, Asyncio | Official initData HMAC-SHA256 validation, sliding-window rate limiter, bounded worker pool |
+| [resilient-feed-scraper](https://github.com/webdarens/resilient-feed-scraper) | Python, HTTPX, ETL | Health-scored proxy rotation and URL-invariant cross-source content deduplication |
 
+## Technical Stack
 
-###
+- **Backend & Automation:** Python 3.11+, FastAPI, Asyncio, Node.js, TypeScript, SQLite / PostgreSQL
+- **Web3 & Payments:** Solana & EVM (Base/ETH/BSC), Ethers.js, Hardhat, NowPayments, Stripe, USDT/USDC webhooks
+- **Integrations & Data:** Telegram Bots & Mini Apps, Telethon, OCR/PDF extraction, CRM & REST pipelines
 
-<div align="center">
-<a href="https://codeforces.com/profile/KKholin">
-    <img src="https://img.shields.io/static/v1?message=Codeforces&logo=codeforces&label=&color=FF0000&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Leet code rating" />
-  </a>
-  <a href="https://t.me/webdaren" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Telegram&logo=telegram&label=&color=2CA5E0&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="telegram logo"  />
-  </a>
-</div>
+## Availability
 
-###
-
-<h3 align="left">👩‍💻 Обо мне</h3>
-
-###
-
-<p align="left" >Я 1C разработчик, призер и победитель олимпиад по алгоритмическим задачам. Имею больше двух лет коммерческого опыта в разработке <br><br>• ⚡ Работал в компании PAVEPO, занимаясь разработкой приложений для автоматизации бизнес процессов<br><br>• 🥇 Призер олимпиады Физтех КОД БУДУЩЕГО  (II  РСОШ)</p>
-
-###
-
-<h3 align="left">📓  Курсы </h3>
-
-| Name of the course  | Date |
-| ------------- | ------------- |
-| C++ intermediate level - МФТИ | November 2023 - June 2024 |
-| Android разработка - Movavi School | December 2020 - May 2021 |
-| Python разработка - Movavi School | March 2021 - June 2022 |
-| iOS разработка - Movavi School | January 2023 - June 2024 |
-| Алгоритмы и структуры данных - Т-поколение | September 2024 - May 2025 |
-
-
-###
-
-<h3 align="left">🛠 Технологии:</h3>
-
-###
-
-<div align="left">
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" height=36"/> 
-  <img width="12" />
-  <img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/git-colored.svg" width="36" height="36" alt="Git" />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="css3 logo"  />
-  <img width="12" />
-</div>
-<p align="center">
-  <img width="600" src="assets/github-snake.svg" alt="snake"/>
-</p>
-
+Available for milestone-based contracts and technical architecture engagements.
