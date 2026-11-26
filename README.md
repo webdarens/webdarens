@@ -1,4 +1,4 @@
-# Michael Smith (@webdarens)
+# Hi
 
 Full-Stack, Python & Web3 Engineer building async backends, crypto payment gateways, DeFi execution tooling, and enterprise automation.
 
